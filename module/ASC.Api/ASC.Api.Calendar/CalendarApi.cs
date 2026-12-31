@@ -2696,7 +2696,6 @@ namespace ASC.Api.Calendar
                         ddayCalendar.Events.Add(convertedEvent);
                     }
                 }
-                ddayCalendar.TimeZones[0].Children.Clear();
                 result = DDayICalParser.SerializeCalendar(ddayCalendar);
 
                 //for yyyyMMdd/P1D date. Bug in the ical.net
